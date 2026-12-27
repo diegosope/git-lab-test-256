@@ -1,0 +1,3 @@
+title: Old Town Walk
+price: 15
+hours: 2
